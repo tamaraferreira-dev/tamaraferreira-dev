@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1025,50:6a0dad,100:c9184a&height=180&section=header&text=T%C3%A2mara%20Ferreira&fontSize=42&fontColor=ffd166&animation=fadeIn&fontAlignY=35&desc=Desenvolvedora%20Full%20Stack%20%7C%20UI%2FUX%20%26%20Universos%20Interativos%20%E2%9C%A8&descAlignY=58&descSize=16" width="100%" />
+  <img src="./banner.svg" alt="Banner Tâmara Ferreira" width="100%" />
 </div>
 
 ### 🌙 Olá, eu sou a Tâmara! *(aka DarkPerséfone nos games)*
